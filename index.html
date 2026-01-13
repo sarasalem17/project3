@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderWay</title>
+</head>
+<body>
+    <aside>
+      <div class="icons  position-fixed top-50 end-0 translate-middle-y mx-1  fs-3  z-3" >
+        <a class="i d-block text-info my-2 " href="#"><i class="fa-brands fa-facebook opacity-50"></i></a>
+        <a class="i d-block text-info my-2 " href="#"><i class="fa-brands fa-twitter opacity-50"></i></a>
+        <a class="i d-block text-info my-2" href="#"><i class="fa-brands fa-whatsapp opacity-50"></i></a>
+        <a class="i d-block text-info my-2" href="#"><i class="fa-brands fa-instagram opacity-50"></i></a>
+        <a class="i d-block text-info my-2" href="#"><i class="fa-brands fa-linkedin-in opacity-50"></i></a>
+        <a class="i d-block text-info my-2" href="#"><i class="fa-brands fa-youtube opacity-50"></i></a>     
+      </div> <!-- /social icons -->
+    </aside>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top  " >
+        <div class="container-fluid">         
+          <img src="images/aboodi-vesakaran-ow1_rWs1510-unsplash.jpg" class="mx-1 rounded-circle" alt="Bootstrap" width="60" height="50" >                        
+          <a class="navbar-brand fs-3 mx-2" href="#">  WanderWay</a>         
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link mx-2 " aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle mx-2" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true">
+                  Destinations
+                </a>
+                <ul class="dropdown-menu">
+                  
+                  <li><a class="dropdown-item" href="#">Cities</a></li>
+                  <li><a class="dropdown-item" href="#">Beaches</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Historical</a></li>
+                  <li><a class="dropdown-item" href="#">Adventure</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Honeymoon Packages</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-2" aria-disabled="true">Special Offers</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-2" href="#">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-2" href="#">Contact Us</a>
+              </li>
+            </ul>
+            <div class=" ">
+               <!-- Button trigger modal 2 -->
+                <button type="button" class=" mx-auto btn btn-info my-3 w-100 d-lg-none  " data-bs-toggle="modal" data-bs-target="#exampleModal1">
+                  Log In
+                </button>
+            </div>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2 search-bar" class="" type="search" placeholder="To Where" aria-label="Search" />
+              <button class="btn btn-outline-info " type="submit">Search</button>        
+            </form>
+            <div >
+               <!-- Button trigger modal -->
+                <button type="button" class=" mx-2 btn btn-info my-2 d-none d-lg-block  " data-bs-toggle="modal" data-bs-target="#exampleModal1" >
+                  Log In
+                </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5 text-info" id="exampleModalLabel">Log in</h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="text-capitalize">
+                <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                <input type="email" class="form-control area" id="exampleFormControlInput1" placeholder="Enter your email">
+              </div>
+              <div class="mb-3">
+                <label for="inputPassword5" class="form-label">Password</label>
+                <input type="password" id="inputPassword5" class="form-control area" placeholder="****" aria-describedby="passwordHelpBlock">
+              </div>
+              <div class="form-check">
+              <input class="form-check-input area" type="checkbox" value="" id="checkDefault">
+              <label class="form-check-label" for="checkDefault">
+                Remember me
+              </label>
+            </div>
+            </div>
+           
+            <button type="button" class="btn btn-info m-3" data-bs-dismiss="modal">log in</button>         
+          </div>
+        </div>
+    </div> <!--/ Modal -->
+    <main>
+        <div id="carouselExampleIndicators" class="carousel slide h-100" >
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    
+  </div>
+  <div class="carousel-inner object-fit-cover h-100">
+    <div class="carousel-item active h-100">
+      <img src="images/ammar-elamir-t6-PRh79B2U-unsplash.jpg" class="d-block   h-100 w-100" alt="...">
+      <div class="carousel-caption rounded-3 shadow px-4 mb-4 w-50 mx-auto py-4 d-block">
+        <h5>Where History Comes Alive</h5>
+        <p>Walk through thousands of years of civilization and timeless wonders.</p>
+        <button type="button" class="btn btn-outline-info ">Discover</button>
+      </div>
+    </div>
+    <div class="carousel-item h-100">
+      <img src="images/arto-suraj-Od1CjWdV9ik-unsplash.jpg" class="d-block  h-100 w-100" alt="...">
+       <div class="carousel-caption  rounded-3 shadow mb-4 w-50 mx-auto py-4 d-block">
+        <h5>A Symbol of Timeless Love</h5>
+        <p>Experience the beauty, culture, and stories behind iconic landmarks.</p>
+        <button type="button" class="btn btn-outline-info">Discover</button>
+      </div>
+    </div>
+    <div class="carousel-item h-100">
+      <img src="images/nicolas-j-leclercq-va_nrBLonf8-unsplash.jpg" class="d-block  h-100 w-100" alt="...">
+      <div class="carousel-caption rounded-3 shadow mb-4 w-50 mx-auto py-4 d-block">
+        <h5>Chase the Northern Lights</h5>
+        <p>Witness one of nature’s most magical phenomena.</p>
+        <button type="button" class="btn btn-outline-info">Discover</button>
+      </div>
+    </div>
+    <div class="carousel-item h-100">
+      <img src="images/ali-maah-zyOeEm4NsPM-unsplash.jpg" class="d-block h-100  h-100 w-100" alt="...">
+      <div class="carousel-caption rounded-3 shadow  mb-4 w-50 mx-auto py-4 d-block">
+        <h5>Escape to Pure Paradise</h5>
+        <p>Relax on crystal-clear waters and unforgettable tropical beaches.</p>
+        <button type="button" class="btn btn-outline-info">Discover</button>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </main>
+    <section class="sec1">
+      <div class="mb-2 mx-auto p-5  text-center">
+        <h1 class="">Welcome to WanderWay </h1>
+        <p class="my-4 mx-auto w-75">Welcome to WanderWay, where every journey takes you through breathtaking landscapes, iconic landmarks, serene beaches, vibrant cities, and hidden gems, offering unforgettable experiences designed to inspire, excite, and create memories that last a lifetime.</p>
+        <button type="button" class="btn  btn-info welcome-btn ">Travel Now</button>
+      </div>
+      
+      <div class=" p-5 bg-grey  ">
+        <h2 class=" text-center  text-capitalize">Why Choose Us </h2>
+      </div>
+      <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button bg-grey shadow-none " type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+              Expertly Planned Trips
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Our travel experts carefully design every trip to ensure comfort, safety, and unforgettable experiences, so you can enjoy your journey without any worries.            </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed bg-grey shadow-none " type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              Best Destinations Worldwide
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+             From iconic landmarks and historic cities to relaxing beaches and hidden gems, we offer a wide range of destinations tailored to every travel style.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed bg-grey shadow-none " type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+               Affordable & Flexible Packages
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              We provide flexible travel packages and competitive prices that fit your budget while delivering exceptional quality and memorable adventures.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="sec2">
+        <div class="  p-5   ">
+          <h2 class=" text-center text-capitalize">translate from arabic to english </h2>
+        </div>
+       
+        <div class="mb-2 p-4 bg-grey text-white ">
+          <h3 class="text-info text-capitalize mb-3">write and translate</h3>
+          
+
+          <!-- Modal -->
+          <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h1 class="modal-title fs-5 text-info" id="exampleModalLabel">WanderWay</h1>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  the message copied
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-info" data-bs-dismiss="modal">ok</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- /Modal -->
+          <textarea class="form-control area border-info my-3" placeholder="Write here " id="exampleFormControlTextarea1" rows="5"></textarea>
+          <!-- Button trigger modal -->
+          <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            copy
+          </button>
+        </div>
+        
+        
+        <div class="  p-5   ">
+          <h2 class=" text-center text-capitalize">translate from arabic to frensh </h2>
+        </div>
+        <div class="mb-2 p-4 bg-grey text-white ">
+          <h3 class="text-info text-capitalize mb-3">write and translate</h3>
+          
+          <textarea class="form-control area border-info my-3" placeholder="Write here " id="exampleFormControlTextarea1" rows="5"></textarea>
+          <!-- Button trigger modal -->
+          <button type="button" class="btn btn-info" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            copy
+          </button>
+        </div>
+       
+        <div class="  p-5   ">
+          <h2 class=" text-center text-capitalize">translate from arabic to german </h2>
+        </div>
+        <div class=" p-4 bg-grey text-white ">
+          <h3 class="text-info text-capitalize mb-3">write and translate</h3>
+          <textarea class="form-control area border-info my-3" placeholder="Write here " id="exampleFormControlTextarea1" rows="5"></textarea>
+          <!-- Button trigger modal -->
+          <button type="button" class="btn btn-info " data-bs-toggle="modal" data-bs-target="#exampleModal">
+            copy
+          </button>
+        </div>
+        
+    </section>
+    <section class="sec3 ">
+      <div class="container-fluid  img-section img-section1"></div>
+    </section>
+    <section class="sec4">
+      <div class="  pt-5   ">
+          <h2 class="text-info text-center text-capitalize">Top Travel Destinations </h2>
+        </div>
+      <div class="sec4-con  container  py-5 " style="width: 85% ;">
+      <div class="cards-parent  text-center justify-content-evenly   row g-5 ">
+        <div class="  col-12 col-sm-6 col-md-4 ">
+          <div class="card shadow border-light"  >
+            <img src="images/mack-ramirez-IDX2TBhCl-w-unsplash.jpg" class="card-img-top " alt="..." style="height: 300px;">
+            <div class="card-body">
+              <h5 class="card-title">Paris</h5>
+              <p class="card-text">Discover the city of love, art, and iconic landmarks like the Eiffel Tower.</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div> <!-- /card-body -->
+          </div> <!-- /card-item -->
+        </div> <!-- /col -->
+
+        <div class=" col-12 col-sm-6 col-md-4">
+          <div class="card shadow border-light"  >
+            <img src="images/mathew-schwartz-Kyxejaf39vM-unsplash.jpg" class="card-img-top" alt="..." style="height: 300px;">
+            <div class="card-body">
+              <h5 class="card-title">Rome</h5>
+              <p class="card-text">Explore ancient history, stunning architecture, and world-famous cuisine.</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div> <!-- /card-body -->
+          </div> <!-- /card-item -->
+        </div> <!-- /col -->
+      
+      <div class=" col-12 col-sm-6 col-md-4">
+          <div class="card shadow border-light"  >
+            <img src="images/isabella-heffner-i-fXYu8rWvI-unsplash.jpg" class="card-img-top" alt="..." style="height: 300px;">
+            <div class="card-body">
+              <h5 class="card-title">London</h5>
+              <p class="card-text">Experience royal history, modern culture, and unforgettable city life.</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div> <!-- /card-body -->
+          </div> <!-- /card-item -->
+        </div> <!-- /col -->
+      
+        <div class=" col-12 col-sm-6 col-md-4">
+          <div class="card shadow border-light"  >
+            <img src="images/raimond-klavins-kOW_LAlLiJs-unsplash.jpg" class="card-img-top" alt="..." style="height: 300px;">
+            <div class="card-body">
+              <h5 class="card-title">Istanbul</h5>
+              <p class="card-text">Where East meets West with rich history and vibrant bazaars.</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div> <!-- /card-body -->
+          </div> <!-- /card-item -->
+        </div> <!-- /col -->
+
+        <div class=" col-12 col-sm-6 col-md-4">
+          <div class="card shadow border-light"  >
+            <img src="images/jaanus-jagomagi-cyhw45yFFIs-unsplash.jpg" class="card-img-top" alt="..." style="height: 300px;">
+            <div class="card-body">
+              <h5 class="card-title">Morocco</h5>
+              <p class="card-text">Experience colorful markets, historic cities, and stunning desert landscapes.</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div> <!-- /card-body -->
+          </div> <!-- /card-item -->
+        </div> <!-- /col -->
+
+        <div class=" col-12 col-sm-6 col-md-4">
+          <div class="card shadow border-light"  >
+            <img src="images/william-olivieri-vhKZvNFmpPU-unsplash.jpg" class="card-img-top" alt="..." style="height: 300px;">
+            <div class="card-body">
+              <h5 class="card-title">China</h5>
+              <p class="card-text">Discover ancient civilizations, modern cities, and rich cultural heritage.</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div> <!-- /card-body -->
+          </div> <!-- /card-item -->
+        </div> <!-- /col -->
+
+        <div class=" col-12 col-sm-6 col-md-4">
+          <div class="card shadow border-light"  >
+            <img src="images/kiko-k-88GKf8o87Kc-unsplash.jpg" class="card-img-top" alt="..." style="height: 300px;">
+            <div class="card-body">
+              <h5 class="card-title">Tokyo</h5>
+              <p class="card-text">A perfect mix of tradition, technology, and unique experiences.</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div> <!-- /card-body -->
+          </div> <!-- /card-item -->
+        </div> <!-- /col -->
+
+        <div class=" col-12 col-sm-6 col-md-4">
+          <div class="card shadow border-light"  >
+            <img src="images/dominic-kurniawan-suryaputra-5oln8EwQZUk-unsplash.jpg" class="card-img-top" alt="..." style="height: 300px;">
+            <div class="card-body">
+              <h5 class="card-title">Sydney</h5>
+              <p class="card-text">Enjoy beautiful beaches, iconic landmarks, and vibrant city life.</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div> <!-- /card-body -->
+          </div> <!-- /card-item -->
+        </div> <!-- /col -->
+       
+      
+   
+    </section>
+    <section class="sec5">
+      <div class="container-fluid  img-section img-section2"></div>
+    </section>
+    <section class="sec-6">
+      <div class="   pt-5 k " >
+          <h2 class="text-info text-center text-capitalize">Our Team</h2>
+      </div> 
+      <div class="container  py-5 " style="width: 85%;" >
+        <div class="thanks-parent justify-content-evenly row g-5">
+          <div class="  col-12 col-sm-6 col-md-4" >
+            <div class="card text-bg-dark w-100 mx-auto d-flex flex-column h-100 " style="height: 20rem;" >
+              <img src="images/img17.jpg" class="card-img w-100 " alt="..." style="height: 20rem;">
+              <div class="card-img-overlay">
+                <h5 class="card-title">All Thanks And Appreciation</h5>
+                <p class="card-text">🕔 June 27 2019</p>
+                <img src="images/img17.jpg" class="img-fluid rounded-pill my-2 mx-2" style="width: 7rem ; height: 8rem;" alt="">
+                <p class="card-text">Eng.Salem shekhier</p>
+                <p class="card-text">Travel Consultant</p>             
+              </div>
+            </div>
+          </div>
+
+          <div class=" col-12 col-sm-6 col-md-4" >
+            <div class="card text-bg-dark w-100 mx-auto d-flex flex-column h-100" style="height: 20rem;" >
+              <img src="images/img56.jpg" class="card-img w-100 " alt="..." style="height: 20rem;">
+              <div class="card-img-overlay">
+                <h5 class="card-title">All Thanks And Appreciation</h5>
+                <p class="card-text">🕔 September 5 2015</p>
+                <img src="images/img56.jpg" class="img-fluid rounded-pill my-2 mx-2" style="width: 7rem ; height: 8rem;" alt="">
+                <p class="card-text">Eng.Mohamed Salem</p>
+                <p class="card-text">Tour Guide</p>                
+              </div>
+            </div>
+          </div> 
+                                <!-- style="min-height: 20rem;" -->  <!-- style="height: 20rem;" -->
+          <div class=" col-12 col-sm-6 col-md-4" >
+            <div class="card text-bg-dark w-100 mx-auto d-flex flex-column h-100" style="height: 20rem;" >
+              <img src="images/img58.jpg" class="card-img w-100 " alt="..." style="height: 20rem;">
+              <div class="card-img-overlay">
+                <h5 class="card-title">All Thanks And Appreciation</h5>
+                <p class="card-text">🕔 Augest 13 2023</p>
+                <img src="images/img58.jpg" class="img-fluid rounded-pill  my-2 mx-2" style="width: 7rem ; height: 8rem;" alt="">
+
+                <p class="card-text">Eng.Ahmed Salem</p>
+                <p class="card-text">Trip Planner</p>
+              </div>
+            </div>
+          </div>
+        </div>        
+      </div>
+    </section> 
+    <section class="sec7">
+      <h2 class="text-center text-info my-5 text-capitalize">recent news</h2>
+
+      <div class="container-lg my-5 news-parent" >
+        <div class="card  mb-3 w-100 h-100">
+          <div class="row g-0 align-items-stretch">
+
+            <div class="col-md-4">
+              <div class="left-clip h-100 d-none d-md-block">
+                <img src="images/chuttersnap--gS54SWrHMg-unsplash.jpg"class="w-100 h-100  news-img"alt="">
+              </div>
+                
+              <div class=" h-100 d-md-none img2 ">
+                <img src="images/chuttersnap--gS54SWrHMg-unsplash.jpg"class="w-100 h-100  "alt="">
+              </div>
+            </div>
+
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title text-info fs-2"> Beyond Borders</h5>
+                <p class="d-inline info-line my-3">Mon.May 25th 2020</p>
+                <p class="card-text mt-3">Tourism is more than just moving from one place to another; it is a journey into cultures, stories, and hidden details that shape every destination. In this episode, we explore how travel opens the mind and changes the way we see the world. From walking through ancient streets to tasting local food made with love, every experience leaves a mark. Traveling helps us understand people, history, and traditions in a deeper way. It teaches patience, curiosity, and respect for differences. Every country has a story waiting to be heard. And every traveler becomes part of that story.</p>
+                
+                <div class="d-grid gap-2 clip-btn d-md-block">
+                  <button class="btn btn-info" type="button">Podcast</button>
+                  <button class="btn btn-info" type="button">50 mins</button>
+                  <button class="btn btn-info" type="button"><i class="fa-solid fa-play"></i> Play Episode</button>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+            <!-- =================================================================== -->
+      <div class="container-lg my-5 news-parent" >
+        <div class="card mb-3 w-100 h-100">
+          <div class="row g-0 align-items-stretch">
+
+            <div class=" h-100 d-md-none img2 ">
+                <img src="images/andre-eusebio-aAzuJy7VAzE-unsplash.jpg"class="w-100 h-100  "alt="">
+              </div>
+            
+
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title fs-3 text-info">Unforgettable Cities</h5>
+                <p class="d-inline info-line my-3">Mon.May 25th 2020</p>
+                <p class="card-text mt-3">Some cities stay with you long after you leave them. In this podcast, we talk about destinations that leave unforgettable memories. The sound of busy streets, the calm of the sea, and the beauty of architecture all come together to create a unique feeling. These cities are not just places on a map, but emotions you carry with you. From sunrise views to night lights, every moment feels special. Travel memories are powerful because they connect places with feelings. And these cities always call you back.</p>
+                
+                <div class="d-grid gap-2 clip-btn d-md-block">
+                  <button class="btn btn-info" type="button">Podcast</button>
+                  <button class="btn btn-info" type="button">47 mins</button>
+                  <button class="btn btn-info" type="button"><i class="fa-solid fa-play"></i> Play Episode</button>
+
+                </div>  
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="right-clip h-100 d-none d-md-block">
+                <img src="images/andre-eusebio-aAzuJy7VAzE-unsplash.jpg"class="w-100 h-100  news-img"alt="">
+              </div>
+            </div>
+              
+
+          </div>
+        </div>
+      </div>
+      <!-- ================================================================================== -->
+
+      <div class="container-lg my-5 news-parent" >
+        <div class="card mb-3 w-100 h-100">
+          <div class="row g-0 align-items-stretch">
+
+            <div class="col-md-4">
+              <div class="left-clip h-100 d-none d-md-block">
+                <img src="images/moon-moons-hAQp-JEYgAI-unsplash.jpg"class="w-100 h-100  news-img"alt="">
+              </div>
+                
+              <div class=" h-100 d-md-none img2 ">
+                <img src="images/moon-moons-hAQp-JEYgAI-unsplash.jpg"class="w-100 h-100  "alt="">
+              </div>
+            </div>
+
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title fs-3 text-info">Nature Escape</h5>
+                <p class="d-inline info-line my-3">Mon.May 25th 2020</p>
+                <p class="card-text mt-3">Not all travel is about crowded cities and famous landmarks. Sometimes, the real beauty is found in nature. This episode focuses on peaceful destinations, breathtaking landscapes, and natural wonders. Mountains, beaches, deserts, and forests offer a different kind of escape. Being close to nature helps people relax and reconnect with themselves. Adventure and calm can exist together in one journey. Nature tourism reminds us how beautiful and powerful the world truly is.</p>
+                
+                <div class="d-grid gap-2 clip-btn d-md-block">
+                  <button class="btn btn-info" type="button">Podcast</button>
+                  <button class="btn btn-info" type="button">1:30 hour</button>
+                  <button class="btn btn-info" type="button"><i class="fa-solid fa-play"></i> Play Episode</button>
+
+                </div>    
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+            <!-- =================================================================== -->
+      <div class="container-lg my-5 news-parent" >
+        <div class="card mb-3 w-100 h-100">
+          <div class="row g-0 align-items-stretch">
+
+            <div class=" h-100 d-md-none img2 ">
+                <img src="images/jake-ingle-qL7mba4e8n8-unsplash.jpg"class="w-100 h-100  "alt="">
+              </div>
+            
+
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title fs-3 text-info">Travel Stories</h5>
+                <p class="d-inline info-line my-3">Mon.May 25th 2020</p>
+                <p class="card-text mt-3">Every traveler has a story, and every trip teaches a lesson. In this podcast, we share inspiring travel experiences from around the world. Stories of discovery, unexpected friendships, and moments that changed lives. Travel pushes people out of their comfort zones and helps them grow. Sometimes the journey is not perfect, but that is what makes it real. These stories show that travel is not about luxury, but about experience. And every journey starts with one brave step.</p>                
+                <div class="d-grid clip-btn gap-2 d-md-block">
+                  <button class="btn btn-info" type="button">Podcast</button>
+                  <button class="btn btn-info" type="button">59 mins</button>
+                  <button class="btn btn-info" type="button"><i class="fa-solid fa-play"></i> Play Episode</button>
+
+                </div>  
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="right-clip h-100 d-none d-md-block">
+                <img src="images/jake-ingle-qL7mba4e8n8-unsplash.jpg"class="w-100 h-100  news-img"alt="">
+              </div>
+            </div>
+              
+
+          </div>
+        </div>
+      </div>
+      <!-- ================================================================================== -->
+
+    </section> 
+    <section class="sec-8">
+      
+      <div class="container my-5 text-center" style="width: 80%;">
+        <div class="row g-5  ">
+          <div class="col-12 col-sm-6 col-md-3  social-img  ">
+            <div class=" rounded-3 shadow py-4">
+              <p class="text-center text-capitalize fs-5">follow now</p>
+              <img src="images/104644082.png" class=" d-block mx-auto" style="width: 100px ; height: 100px;" alt="">
+              <a href="#" class="text-capitalize">go to link</a>
+            </div>           
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3  social-img  ">
+            <div class="rounded-3 shadow py-4">
+              <p class="text-center text-capitalize fs-5">follow now</p>
+              <img src="images/whatsapp_798572-489.png" class=" d-block mx-auto" style="width: 100px ; height: 100px;" alt="">
+              <a href="#" class="text-capitalize">go to link</a>
+            </div>           
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3  social-img  ">
+            <div class="rounded-3 shadow py-4">
+              <p class="text-center text-capitalize fs-5">follow now</p>
+              <img src="images/v982-d3-04-removebg-preview.png" class=" d-block mx-auto" style="width: 100px ; height: 100px;" alt="">
+              <a href="#" class="text-capitalize">go to link</a>
+            </div>           
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3  social-img">
+            <div class="rounded-3 shadow py-4">
+              <p class="text-center text-capitalize fs-5">follow now</p>
+              <img src="images/10464412.png" class=" d-block mx-auto" style="width: 100px ; height: 100px;" alt="">
+              <a href="#" class="text-capitalize ">go to link</a>
+            </div>           
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+    <footer class=" pt-5 px-2 bg-grey ">
+      
+      <hr class="mt-2">
+      <div class="container justify-content-evenly  ">
+        <div class="row text-center ">
+          <div class="col-12  col-sm-4 ">
+            <div class=" ">
+              
+              <img src="images/nick-karvounis-dgRh4MQ1AGQ-unsplash.jpg" class="mx-auto   img-thumbnail rounded-circle" style="width: 150px ; height: 150px;" alt="">
+              <h4 class="text-capitalize my-3">contact us</h4>
+              <p>Tel: 000-000-000</p>
+              <p>Address: EGYPT</p>
+              <p>Fax: 000-000-000</p>
+              <hr class="d-block d-sm-none w-75 mx-auto">
+            </div>
+          </div>
+
+           <div class="col-12  col-sm-4 ">
+            <div class="">
+              
+              <img src="images/isabella-heffner-i-fXYu8rWvI-unsplash.jpg" class="mx-auto  img-thumbnail rounded-circle" style="width: 150px ; height: 150px;" alt="">
+              <h4 class="text-capitalize my-3">important links</h4>
+              <p>Tours & Packages</p>
+              <p>Destinations</p>
+              <p>FAQs</p>
+              <hr class="d-block d-sm-none w-75 mx-auto">
+            </div>
+          </div>
+
+           <div class="col-12  col-sm-4 ">
+            <div class="">
+              
+              <img src="images/elizeu-dias-SEq9dyZSe6c-unsplash.jpg" class="mx-auto img-thumbnail rounded-circle" style="width: 150px ; height: 150px;" alt="">
+              <h4 class="text-capitalize my-3">Support</h4>
+              <p>Customer Service</p>
+              <p>Booking Policy</p>
+              <p>Help Center</p>
+             
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <hr>
+      <p class="text-center">© 2026 <span class="footer-span fs-5">WanderWay</span> . Made with passion . All rights reserved.</p>
+    </footer>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
